@@ -234,3 +234,11 @@ h1 em,h2 em{font-style:italic;color:var(--or)}
 }
 @media (prefers-reduced-motion:reduce){.anim-in{animation:none;opacity:1;transform:none}.hero-motif{animation:none}}
 #menu-du-jour{border:1px solid var(--or);border-radius:16px;padding:24px 26px;background:var(--fond-2)}
+
+.atouts{display:flex;flex-direction:column;gap:26px;border-left:1px solid var(--ligne);padding-left:36px}
+.atout{display:flex;gap:20px;align-items:flex-start}
+.atout svg{flex:none;width:52px;height:52px;color:var(--or);transition:transform .4s}
+.atout:hover svg{transform:translateY(-3px) rotate(-4deg)}
+.atout h3{font-size:22px;margin-bottom:4px}
+.atout p{margin:0;color:var(--texte-2);font-size:15.5px}
+@media (max-width:900px){.atouts{border-left:0;padding-left:0;border-top:1px solid var(--ligne);padding-top:28px}}

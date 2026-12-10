@@ -15,8 +15,8 @@ hero: true
   <div class="wrap hero-contenu">
     <div class="eyebrow anim-in" style="--d:0">Grillades · Mezzés · Shisha</div>
     <img class="hero-logo anim-in" style="--d:1" src="{{ '/assets/img/logo.webp' | relative_url }}" alt="Damas Grill, cuisine orientale" width="732" height="180" fetchpriority="high">
-    <h1 class="anim-in" style="--d:2">Les saveurs de Damas, <em>grillées sous vos yeux.</em></h1>
-    <p class="anim-in" style="--d:3">Brochettes, chawarma, falafels maison et mezzés à partager, au cœur de <span style="white-space:nowrap">La Chaux-de-Fonds</span>.</p>
+    <h1 class="anim-in" style="--d:2">Les saveurs de Damas, <em>grillées comme là-bas.</em></h1>
+    <p class="anim-in" style="--d:3">Brochettes, chawarma, falafels et mezzés à partager, au cœur de <span style="white-space:nowrap">La Chaux-de-Fonds</span>.</p>
     <div class="actions anim-in" style="--d:4">
       <a class="btn btn-or" href="{{ '/carte/' | relative_url }}">Voir la carte <span aria-hidden="true">→</span></a>
       {% if r.just_eat != "" %}<a class="btn" href="{{ r.just_eat }}" rel="noopener" target="_blank">Commander sur Just Eat</a>{% endif %}
@@ -38,11 +38,19 @@ hero: true
       <h2>Un restaurant <em>chaleureux,</em> une cuisine généreuse.</h2>
       <p class="muted">Viandes marinées et grillées, mezzés chauds et froids, pides et pizzas au four : chez Damas Grill, on mange comme à Damas, sur place, à emporter ou livré chez vous.</p>
     </div>
-    <div class="chiffres">
-      <div class="chiffre reveal" style="--d:0"><strong><span data-compteur="6">6</span>/7</strong><span>jours d'ouverture</span></div>
-      <div class="chiffre reveal" style="--d:1"><strong><span data-compteur="15">15</span></strong><span>assiettes spécialités</span></div>
-      <div class="chiffre reveal" style="--d:2"><strong><span data-compteur="1">1</span>h</strong><span>shisha le week-end</span></div>
-      <div class="chiffre reveal" style="--d:3"><strong>3</strong><span>façons : sur place, à emporter, livré</span></div>
+    <div class="atouts">
+      <div class="atout reveal" style="--d:0">
+        <svg aria-hidden="true" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M24 5c4 6 10 9 10 18a10 10 0 0 1-20 0c0-4 2-7 4-9 0 4 2 6 4 6 0-6-2-10 2-15z"/><path d="M8 43h32M14 38h20"/></svg>
+        <div><h3>Le goût du grill</h3><p>Kofta, taouk, mchakal : brochettes marinées et grillées, servies avec houmous et moutabal.</p></div>
+      </div>
+      <div class="atout reveal" style="--d:1">
+        <svg aria-hidden="true" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="24" cy="30" rx="18" ry="7"/><path d="M6 30c0 8 8 12 18 12s18-4 18-12"/><circle cx="17" cy="28" r="3"/><circle cx="26" cy="26" r="3"/><circle cx="32" cy="30" r="2.5"/><path d="M20 14c0-3 3-3 3-6M27 15c0-3 3-3 3-6"/></svg>
+        <div><h3>Mezzés à partager</h3><p>Houmous, moutabal, taboulé, fattouche, fatayer… chauds ou froids, dès 2.–.</p></div>
+      </div>
+      <div class="atout reveal" style="--d:2">
+        <svg aria-hidden="true" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 14h22v20H6zM28 20h8l6 7v7h-14z"/><circle cx="14" cy="36" r="4"/><circle cx="35" cy="36" r="4"/></svg>
+        <div><h3>Sur place, à emporter ou livré</h3><p>En salle, à emporter, ou livré chez vous avec Just Eat.</p></div>
+      </div>
     </div>
   </div>
 </section>
