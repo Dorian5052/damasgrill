@@ -76,3 +76,14 @@ menu_du_jour:
       prix: "15.–"
     - nom: "Soupe de lentilles maison"
       prix: "5.–"
+
+# Questions fréquentes (accueil)
+faq:
+  - q: "Faites-vous la livraison ?"
+    r: "Oui. Commandez sur Just Eat, ou appelez-nous pour une commande à emporter."
+  - q: "Avez-vous des plats végétariens ?"
+    r: "Oui : falafels, mezzés (houmous, moutabal, taboulé, fattouche…), pides et pizzas végétariens, fatayer au fromage ou aux épinards."
+  - q: "Que contiennent les assiettes ?"
+    r: "Toutes nos assiettes sont servies avec houmous et moutabal, sauf le cordon bleu et les nuggets."
+  - q: "Jusqu'à quelle heure peut-on venir pour la shisha ?"
+    r: "Du mardi au jeudi jusqu'à 23h, le vendredi et le samedi jusqu'à 1h. Nous sommes fermés le lundi."

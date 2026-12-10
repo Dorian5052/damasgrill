@@ -2,42 +2,62 @@
 layout: default
 title: Accueil
 titre_seo: "Damas Grill | Restaurant oriental à La Chaux-de-Fonds"
-description: "Damas Grill, cuisine orientale à La Chaux-de-Fonds : brochettes, chawarma, falafels, mezzés, pides et pizzas. Ouvert du mardi au dimanche, espace shisha."
+description: "Damas Grill, cuisine orientale à La Chaux-de-Fonds : brochettes, chawarma, falafels, mezzés, pides et pizzas. Sur place, à emporter ou en livraison. Espace shisha."
 schema: true
 maps: true
+hero: true
 ---
 {%- assign r = site.data.restaurant -%}
 <section class="hero">
   {%- comment -%} Photo d'ambiance : déposer assets/img/accueil.jpg puis décommenter la ligne suivante {%- endcomment -%}
   {%- comment -%}<img class="hero-photo" src="{{ '/assets/img/accueil.jpg' | relative_url }}" alt="" fetchpriority="high">{%- endcomment -%}
-  <div class="wrap">
-    <img class="hero-logo" src="{{ '/assets/img/logo.webp' | relative_url }}" alt="Damas Grill, cuisine orientale" width="732" height="180" fetchpriority="high">
-    <h1>Grillades, mezzés et saveurs de Damas au cœur de <span style="white-space:nowrap">La Chaux-de-Fonds</span></h1>
-    <p>Brochettes grillées, chawarma, falafels maison et mezzés à partager. Sur place, à emporter ou en livraison, du mardi au dimanche.</p>
-    <div class="actions">
-      <a class="btn btn-or" href="{{ '/carte/' | relative_url }}">Voir la carte</a>
+  <div class="hero-motif" aria-hidden="true"></div>
+  <div class="wrap hero-contenu">
+    <div class="eyebrow anim-in" style="--d:0">Grillades · Mezzés · Shisha</div>
+    <img class="hero-logo anim-in" style="--d:1" src="{{ '/assets/img/logo.webp' | relative_url }}" alt="Damas Grill, cuisine orientale" width="732" height="180" fetchpriority="high">
+    <h1 class="anim-in" style="--d:2">Les saveurs de Damas, <em>grillées sous vos yeux.</em></h1>
+    <p class="anim-in" style="--d:3">Brochettes, chawarma, falafels maison et mezzés à partager, au cœur de <span style="white-space:nowrap">La Chaux-de-Fonds</span>.</p>
+    <div class="actions anim-in" style="--d:4">
+      <a class="btn btn-or" href="{{ '/carte/' | relative_url }}">Voir la carte <span aria-hidden="true">→</span></a>
       {% if r.just_eat != "" %}<a class="btn" href="{{ r.just_eat }}" rel="noopener" target="_blank">Commander sur Just Eat</a>{% endif %}
-      <a class="btn" href="tel:{{ r.telephone_lien }}">{% include icone-tel.html %}Appeler</a>
-      <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination={{ r.maps_recherche | url_encode }}" rel="noopener" target="_blank">Itinéraire</a>
+    </div>
+  </div>
+  <div class="hero-infos">
+    <div class="wrap">
+      <div><span class="label">Horaires</span>Mardi – dimanche, 10h – 23h</div>
+      <div><span class="label">Adresse</span>{{ r.adresse.rue }}, {{ r.adresse.ville }}</div>
+      <div><span class="label">Téléphone</span><a href="tel:{{ r.telephone_lien }}">{{ r.telephone_affiche }}</a></div>
     </div>
   </div>
 </section>
 
-<div class="bandeau"><div class="wrap">
-  {%- for l in r.bandeau_horaires %}<span>{{ l }}</span>{% endfor -%}
-</div></div>
-
 <section class="section">
+  <div class="wrap presentation">
+    <div class="reveal">
+      <div class="eyebrow">Bienvenue</div>
+      <h2>Un restaurant <em>chaleureux,</em> une cuisine généreuse.</h2>
+      <p class="muted">Viandes marinées et grillées, mezzés chauds et froids, pides et pizzas au four : chez Damas Grill, on mange comme à Damas, sur place, à emporter ou livré chez vous.</p>
+    </div>
+    <div class="chiffres">
+      <div class="chiffre reveal" style="--d:0"><strong><span data-compteur="6">6</span>/7</strong><span>jours d'ouverture</span></div>
+      <div class="chiffre reveal" style="--d:1"><strong><span data-compteur="15">15</span></strong><span>assiettes spécialités</span></div>
+      <div class="chiffre reveal" style="--d:2"><strong><span data-compteur="1">1</span>h</strong><span>shisha le week-end</span></div>
+      <div class="chiffre reveal" style="--d:3"><strong>3</strong><span>façons : sur place, à emporter, livré</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-serree">
   <div class="wrap">
-    <div class="section-tete">
+    <div class="section-tete reveal">
       <div class="eyebrow">Nos spécialités</div>
-      <h2>Les assiettes de la maison</h2>
+      <h2>Les assiettes <em>de la maison</em></h2>
       <p class="muted">Servies avec houmous et moutabal (sauf cordon bleu et nuggets).</p>
     </div>
     <div class="grille-plats">
       {%- for p in r.a_la_une %}
-      <article class="plat">
-        {% if p.photo != "" %}<img src="{{ p.photo | relative_url }}" alt="{{ p.nom }}" loading="lazy" width="800" height="600">{% else %}{% include photo-vide.html %}{% endif %}
+      <article class="plat reveal" style="--d:{{ forloop.index0 }}">
+        <div class="plat-image">{% if p.photo != "" %}<img src="{{ p.photo | relative_url }}" alt="{{ p.nom }}" loading="lazy" width="800" height="600">{% else %}{% include photo-vide.html %}{% endif %}</div>
         <div class="plat-corps">
           <div class="plat-tete"><h3>{{ p.nom }}</h3><span class="prix">{{ p.prix }}</span></div>
           <p>{{ p.description }}</p>
@@ -48,11 +68,12 @@ maps: true
   </div>
 </section>
 
-<section class="wrap" aria-labelledby="mdj">
+<section class="wrap reveal" aria-labelledby="mdj">
   {%- assign m = r.menu_du_jour -%}
   <div class="mdj">
     {% include photo-vide.html %}
     <div class="mdj-corps">
+      <div class="eyebrow">Tous les jours</div>
       <div class="mdj-tete"><h2 id="mdj">Menu du jour</h2><span class="mdj-prix">{{ m.prix }}</span></div>
       <p class="muted">{{ m.choix }}</p>
       <p>{{ m.accompagnement }}</p>
@@ -63,25 +84,39 @@ maps: true
 
 <section class="section">
   <div class="wrap">
-    <div class="section-tete">
+    <div class="section-tete reveal">
       <div class="eyebrow">La carte</div>
-      <h2>De quoi avez-vous envie ?</h2>
+      <h2>De quoi avez-vous <em>envie ?</em></h2>
     </div>
     <div class="rubriques">
-      <a href="{{ '/carte/#mezzes-chauds' | relative_url }}"><strong>Mezzés</strong><span>chauds et froids</span></a>
-      <a href="{{ '/carte/#specialites' | relative_url }}"><strong>Spécialités</strong><span>brochettes et assiettes</span></a>
-      <a href="{{ '/carte/#sandwichs' | relative_url }}"><strong>Sandwichs &amp; galettes</strong><span>tacos, bowl et box</span></a>
-      <a href="{{ '/carte/#pides' | relative_url }}"><strong>Pides &amp; pizzas</strong><span>au four</span></a>
-      <a href="{{ '/carte/#boissons' | relative_url }}"><strong>Boissons</strong><span>softs, vins, bières</span></a>
+      <a class="reveal" style="--d:0" href="{{ '/carte/#mezzes-chauds' | relative_url }}"><span class="num">01</span><strong>Mezzés</strong><span>chauds et froids</span><span class="fleche" aria-hidden="true">→</span></a>
+      <a class="reveal" style="--d:1" href="{{ '/carte/#specialites' | relative_url }}"><span class="num">02</span><strong>Spécialités</strong><span>brochettes et assiettes</span><span class="fleche" aria-hidden="true">→</span></a>
+      <a class="reveal" style="--d:2" href="{{ '/carte/#sandwichs' | relative_url }}"><span class="num">03</span><strong>Sandwichs &amp; galettes</strong><span>tacos, bowl et box</span><span class="fleche" aria-hidden="true">→</span></a>
+      <a class="reveal" style="--d:3" href="{{ '/carte/#pides' | relative_url }}"><span class="num">04</span><strong>Pides &amp; pizzas</strong><span>au four</span><span class="fleche" aria-hidden="true">→</span></a>
+      <a class="reveal" style="--d:4" href="{{ '/carte/#boissons' | relative_url }}"><span class="num">05</span><strong>Boissons</strong><span>softs, vins, bières</span><span class="fleche" aria-hidden="true">→</span></a>
     </div>
   </div>
 </section>
 
-<section id="shisha" class="section bloc-sombre">
+<section class="section bloc-sombre">
+  <div class="wrap">
+    <div class="section-tete reveal">
+      <div class="eyebrow">Commander</div>
+      <h2>Simple <em>comme un coup de fil.</em></h2>
+    </div>
+    <ol class="etapes">
+      <li class="reveal" style="--d:0"><span class="num">1</span><h3>Choisissez</h3><p class="muted">Parcourez <a href="{{ '/carte/' | relative_url }}">la carte</a> : mezzés, assiettes, sandwichs, pides…</p></li>
+      <li class="reveal" style="--d:1"><span class="num">2</span><h3>Commandez</h3><p class="muted">Appelez le <a href="tel:{{ r.telephone_lien }}">{{ r.telephone_affiche }}</a>{% if r.just_eat != "" %} ou commandez sur <a href="{{ r.just_eat }}" rel="noopener" target="_blank">Just Eat</a>{% endif %}.</p></li>
+      <li class="reveal" style="--d:2"><span class="num">3</span><h3>Régalez-vous</h3><p class="muted">Sur place, à emporter ou livré chez vous.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="shisha" class="section">
   <div class="wrap duo">
-    <div>
+    <div class="reveal">
       <div class="eyebrow">Espace shisha</div>
-      <h2>Prolongez la soirée</h2>
+      <h2>Prolongez <em>la soirée.</em></h2>
       <p class="muted">{{ r.shisha_texte }}</p>
       <ul class="horaires">
         {%- for h in r.horaires_shisha %}
@@ -89,25 +124,39 @@ maps: true
         {%- endfor %}
       </ul>
     </div>
-    {% include photo-vide.html %}
+    <div class="reveal" style="--d:1">{% include photo-vide.html %}</div>
+  </div>
+</section>
+
+<section class="section bloc-sombre">
+  <div class="wrap faq-grille">
+    <div class="reveal">
+      <div class="eyebrow">Questions fréquentes</div>
+      <h2>Bon <em>à savoir.</em></h2>
+      <p class="muted">Une autre question ? Appelez-nous au <a href="tel:{{ r.telephone_lien }}">{{ r.telephone_affiche }}</a>.</p>
+    </div>
+    <div class="faq">
+      {%- for f in r.faq %}
+      <details class="reveal" style="--d:{{ forloop.index0 }}"><summary>{{ f.q }}</summary><p>{{ f.r }}</p></details>
+      {%- endfor %}
+    </div>
   </div>
 </section>
 
 <section class="section avis">
-  <div class="wrap" style="text-align:center">
-    <div class="eyebrow">Votre avis compte</div>
-    <h2 style="font-size:clamp(28px,3.4vw,36px);margin:8px 0 12px">Vous avez aimé votre repas ?</h2>
-    <p class="muted" style="margin:0 auto 22px;max-width:520px">Laissez-nous un avis sur Google : cela nous aide beaucoup et permet à d'autres gourmands de nous découvrir.</p>
-    <a class="btn btn-or" href="{{ r.avis_google }}" rel="noopener" target="_blank">
-      <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg>
-      Laisser un avis Google</a>
+  <div class="wrap reveal" style="text-align:center">
+    <div class="etoiles" aria-hidden="true">★★★★★</div>
+    <h2>Vous avez aimé <em>votre repas ?</em></h2>
+    <p class="muted" style="margin:12px auto 22px;max-width:520px">Laissez-nous un avis sur Google : cela nous aide beaucoup et permet à d'autres gourmands de nous découvrir.</p>
+    <a class="btn btn-or" href="{{ r.avis_google }}" rel="noopener" target="_blank">Laisser un avis Google <span aria-hidden="true">→</span></a>
   </div>
 </section>
 
-<section id="infos" class="section">
+<section id="infos" class="section bloc-sombre">
   <div class="wrap infos">
-    <div class="infos-texte">
-      <h2>Infos &amp; accès</h2>
+    <div class="infos-texte reveal">
+      <div class="eyebrow">Nous trouver</div>
+      <h2>Infos <em>&amp; accès</em></h2>
       <div>
         <div class="label">Adresse</div>
         <address style="font-style:normal">{{ r.adresse.rue }}<br>{{ r.adresse.npa }} {{ r.adresse.ville }}</address>
@@ -130,15 +179,25 @@ maps: true
       </div>
       <div class="actions" style="justify-content:flex-start">
         <a class="btn btn-or" href="tel:{{ r.telephone_lien }}">{% include icone-tel.html %}Appeler</a>
-        {% if r.just_eat != "" %}<a class="btn" href="{{ r.just_eat }}" rel="noopener" target="_blank">Commander sur Just Eat</a>{% endif %}
-        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query={{ r.maps_recherche | url_encode }}" rel="noopener" target="_blank">Ouvrir dans Google Maps</a>
+        <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination={{ r.maps_recherche | url_encode }}" rel="noopener" target="_blank">Itinéraire</a>
       </div>
     </div>
-    <div class="carte-maps" data-maps="{{ r.maps_recherche }}">
+    <div class="carte-maps reveal" style="--d:1" data-maps="{{ r.maps_recherche }}">
       <div>
         <p>Le plan est fourni par Google Maps. En l'affichant, vous acceptez que Google reçoive votre adresse IP.</p>
         <button class="btn" type="button">Afficher le plan</button>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-final">
+  <div class="wrap reveal">
+    <h2>Une envie <em>d'Orient ?</em></h2>
+    <p>Sur place, à emporter ou livré : on s'occupe de tout.</p>
+    <div class="actions">
+      <a class="btn btn-sombre" href="tel:{{ r.telephone_lien }}">{% include icone-tel.html %}{{ r.telephone_affiche }}</a>
+      {% if r.just_eat != "" %}<a class="btn btn-contour-sombre" href="{{ r.just_eat }}" rel="noopener" target="_blank">Commander sur Just Eat</a>{% endif %}
     </div>
   </div>
 </section>

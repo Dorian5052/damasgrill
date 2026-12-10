@@ -23,7 +23,7 @@
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
-<header class="header">
+<header class="header{% if page.hero %} header-transparent{% endif %}">
   <div class="wrap">
     <a class="brand" href="{{ '/' | relative_url }}">DAMAS GRILL</a>
     <nav class="nav" aria-label="Navigation principale">
@@ -39,13 +39,41 @@
 {{ content }}
 </main>
 <footer class="footer">
-  <div class="wrap">
-    <span class="brand">DAMAS GRILL</span>
-    <span>{{ r.adresse.rue }}, {{ r.adresse.npa }} {{ r.adresse.ville }} · <a href="tel:{{ r.telephone_lien }}">{{ r.telephone_affiche }}</a></span>
-    <span><a href="{{ '/mentions-legales/' | relative_url }}">Mentions légales et confidentialité</a></span>
+  <div class="wrap footer-grille">
+    <div>
+      <img src="{{ '/assets/img/logo.webp' | relative_url }}" alt="Damas Grill" width="240" height="59" loading="lazy" style="width:240px">
+      <p>{{ r.services }}.</p>
+    </div>
+    <div>
+      <div class="label">Pages</div>
+      <a href="{{ '/' | relative_url }}">Accueil</a>
+      <a href="{{ '/carte/' | relative_url }}">La carte</a>
+      <a href="{{ '/#shisha' | relative_url }}">Shisha</a>
+      <a href="{{ '/#infos' | relative_url }}">Infos &amp; accès</a>
+    </div>
+    <div>
+      <div class="label">Horaires</div>
+      {%- for h in r.horaires_restaurant %}<span>{{ h.jours }} : {{ h.heures }}</span>{% endfor %}
+      <span>Shisha ven.–sam. jusqu'à 1h</span>
+    </div>
+    <div>
+      <div class="label">Contact</div>
+      <span>{{ r.adresse.rue }}</span>
+      <span>{{ r.adresse.npa }} {{ r.adresse.ville }}</span>
+      <a href="tel:{{ r.telephone_lien }}">{{ r.telephone_affiche }}</a>
+    </div>
+  </div>
+  <div class="wrap footer-bas">
+    <span>© {{ site.time | date: "%Y" }} {{ r.nom }}</span>
+    <a href="{{ '/mentions-legales/' | relative_url }}">Mentions légales et confidentialité</a>
   </div>
 </footer>
-<a class="appel-flottant" href="tel:{{ r.telephone_lien }}" aria-label="Appeler {{ r.nom }}">{% include icone-tel.html %}</a>
+<nav class="barre-mobile" aria-label="Actions rapides">
+  <a href="{{ '/carte/' | relative_url }}"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5V4.5A2.5 2.5 0 0 1 6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5zM8 7h8M8 11h8"/></svg>Carte</a>
+  {% if r.just_eat != "" %}<a href="{{ r.just_eat }}" rel="noopener" target="_blank"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4zM3 6h18M16 10a4 4 0 0 1-8 0"/></svg>Commander</a>{% endif %}
+  <a class="appel" href="tel:{{ r.telephone_lien }}">{% include icone-tel.html %}Appeler</a>
+</nav>
+<script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>
 {% if page.maps %}<script src="{{ '/assets/js/maps.js' | relative_url }}" defer></script>{% endif %}
 </body>
 </html>
