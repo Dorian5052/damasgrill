@@ -4,6 +4,13 @@
 #  Pour retirer un plat : supprimer ses lignes (nom, prix, desc).
 #  "desc" est facultatif.
 # ============================================================
+- id: menu-du-jour
+  titre: "Menu du jour"
+  plats:
+    - { nom: "Menu du jour", prix: "20.–", desc: "Au choix : brochette taouk poulet, brochette kofta agneau, poêlée de poivrons, foie d'agneau ou kebab. Avec boisson, salade, riz et frites" }
+    - { nom: "Menu fahita poulet", prix: "15.–", desc: "Sandwich fahita poulet, frites maison et boisson" }
+    - { nom: "Soupe de lentilles maison", prix: "5.–" }
+
 - id: mezzes-chauds
   titre: "Mezzés chauds"
   plats:
@@ -54,7 +61,6 @@
     - { nom: "Tacos", prix: "12.–", desc: "Kebab, kofta, nuggets, steak vigneron, merguez, falafel ou cordon bleu" }
     - { nom: "Tacos bowl", prix: "14.–", desc: "Kebab, nuggets, cordon bleu ou poulet, avec frites, mozzarella et sauces" }
     - { nom: "Box", prix: "12.–", desc: "Nuggets, kebab ou falafel" }
-    - { nom: "Menu fahita poulet", prix: "15.–", desc: "Sandwich fahita poulet, frites maison et boisson" }
 
 - id: pides
   titre: "Pides"
@@ -85,12 +91,6 @@
     - { nom: "Kebab", prix: "18.–", desc: "Viande de kebab, oignons" }
     - { nom: "Viande hachée", prix: "18.–", desc: "Viande hachée, tranches d'oignons" }
     - { nom: "Patron", prix: "18.–", desc: "Saucisse syrienne, olives, oignons" }
-
-- id: menu-du-jour
-  titre: "Menu du jour & soupe"
-  plats:
-    - { nom: "Menu du jour", prix: "20.–", desc: "Au choix : brochette taouk poulet, brochette kofta agneau, poêlée de poivrons, foie d'agneau ou kebab. Avec boisson, salade, riz et frites" }
-    - { nom: "Soupe de lentilles maison", prix: "5.–" }
 
 - id: boissons
   titre: "Boissons"

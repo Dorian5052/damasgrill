@@ -233,3 +233,4 @@ h1 em,h2 em{font-style:italic;color:var(--or)}
   .chiffre strong{font-size:32px}
 }
 @media (prefers-reduced-motion:reduce){.anim-in{animation:none;opacity:1;transform:none}.hero-motif{animation:none}}
+#menu-du-jour{border:1px solid var(--or);border-radius:16px;padding:24px 26px;background:var(--fond-2)}
