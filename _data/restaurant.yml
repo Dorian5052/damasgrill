@@ -87,3 +87,12 @@ faq:
     r: "Toutes nos assiettes sont servies avec houmous et moutabal, sauf le cordon bleu et les nuggets."
   - q: "Jusqu'à quelle heure peut-on venir pour la shisha ?"
     r: "Du mardi au jeudi jusqu'à 23h, le vendredi et le samedi jusqu'à 1h. Nous sommes fermés le lundi."
+
+# Avis clients (recopiés de Google, avec l'accord du restaurant). Garder des extraits fidèles.
+avis:
+  - nom: "Victor B."
+    texte: "Super restaurant, on y était en famille. Les grillades sont très bonnes, les côtelettes d'agneau surtout un régal. Le houmous est excellent. Le personnel est super sympa, ils prennent soin des clients."
+  - nom: "M."
+    texte: "Tout était parfait : les viandes étaient tendres et pleines de goût, les sauces maison excellentes et les portions très généreuses. Un accueil chaleureux, une cuisine de qualité et une très belle expérience du début à la fin."
+  - nom: "Mima"
+    texte: "Première fois que je mange à Damas et honnêtement je me suis régalée. Le service, l'ambiance, au top : serveur très gentil, à l'écoute et rigolo. Je recommande mille fois, vous allez vous régaler !"

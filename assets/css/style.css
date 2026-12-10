@@ -126,7 +126,7 @@ h1,h2,h3{font-family:var(--titre);font-weight:400;line-height:1.2;margin:0}
 .ligne .nom{font-family:var(--titre);font-size:19px}
 .liste .desc{display:block;color:var(--texte-2);font-size:15px;margin-top:1px}
 
-.avis{border-top:1px solid var(--ligne);padding-bottom:16px}
+.avis{border-top:1px solid var(--ligne)}
 
 /* Pied de page */
 .footer{border-top:1px solid var(--ligne);background:#151311;color:var(--texte-2);font-size:14px}
@@ -259,3 +259,12 @@ h1 em,h2 em{font-style:italic;color:var(--or)}
 @media (max-width:600px){.sommaire-ligne{grid-template-columns:40px minmax(0,1fr) 24px;gap:12px;padding:20px 4px}.sommaire-prix{display:none}}
 
 .etapes .num svg{width:22px;height:22px}
+
+.grille-avis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px}
+.carte-avis{margin:0;background:var(--fond-2);border:1px solid var(--ligne);border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:16px;position:relative;transition:transform .35s,border-color .35s}
+.carte-avis:hover{transform:translateY(-5px);border-color:var(--or)}
+.carte-avis::before{content:"“";position:absolute;right:22px;top:4px;font-family:var(--titre);font-size:90px;line-height:1;color:rgba(201,165,92,.18)}
+.etoiles-petites{color:var(--or);letter-spacing:3px;font-size:16px}
+.carte-avis blockquote{margin:0;font-family:var(--titre);font-style:italic;font-size:18px;line-height:1.55;color:var(--texte);flex:1}
+.carte-avis figcaption{display:flex;flex-direction:column;gap:2px;border-top:1px solid var(--ligne);padding-top:14px}
+.carte-avis figcaption span{color:var(--texte-2);font-size:13px}

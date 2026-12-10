@@ -178,11 +178,25 @@ hero: true
 </section>
 
 <section class="section avis">
-  <div class="wrap reveal" style="text-align:center">
-    <div class="etoiles" aria-hidden="true">★★★★★</div>
-    <h2>Vous avez aimé <em>votre repas ?</em></h2>
-    <p class="muted" style="margin:12px auto 22px;max-width:520px">Laissez-nous un avis sur Google : cela nous aide beaucoup et permet à d'autres gourmands de nous découvrir.</p>
-    <a class="btn btn-or" href="{{ r.avis_google }}" rel="noopener" target="_blank">Laisser un avis Google <span aria-hidden="true">→</span></a>
+  <div class="wrap">
+    <div class="section-tete reveal">
+      <div class="etoiles" aria-hidden="true">★★★★★</div>
+      <h2>Ils en <em>parlent.</em></h2>
+      <p class="muted">Quelques avis laissés par nos clients sur Google.</p>
+    </div>
+    <div class="grille-avis">
+      {%- for a in r.avis %}
+      <figure class="carte-avis reveal" style="--d:{{ forloop.index0 }}">
+        <div class="etoiles-petites" role="img" aria-label="5 étoiles sur 5">★★★★★</div>
+        <blockquote>« {{ a.texte }} »</blockquote>
+        <figcaption><strong>{{ a.nom }}</strong><span>Avis Google</span></figcaption>
+      </figure>
+      {%- endfor %}
+    </div>
+    <div class="reveal" style="text-align:center;margin-top:36px">
+      <p class="muted" style="margin:0 0 16px">Vous avez aimé votre repas ? Votre avis nous aide beaucoup.</p>
+      <a class="btn btn-or" href="{{ r.avis_google }}" rel="noopener" target="_blank">Laisser un avis Google <span aria-hidden="true">→</span></a>
+    </div>
   </div>
 </section>
 
