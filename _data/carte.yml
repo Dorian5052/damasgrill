@@ -1,0 +1,124 @@
+# ============================================================
+#  LA CARTE  (une rubrique = un bloc "- id / titre / plats")
+#  Pour changer un prix : modifier la ligne "prix".
+#  Pour retirer un plat : supprimer ses lignes (nom, prix, desc).
+#  "desc" est facultatif.
+# ============================================================
+- id: mezzes-chauds
+  titre: "Mezzés chauds"
+  plats:
+    - { nom: "Krass kebbé (la pièce)", prix: "4.–", desc: "Boulette de pâte de viande et boulgour, oignons et pignons" }
+    - { nom: "Fatayer viande (la pièce)", prix: "3.–", desc: "Pâtisserie salée fourrée à la viande d'agneau" }
+    - { nom: "Fatayer fromage (la pièce)", prix: "3.–", desc: "Fourrée à la mozzarella et au fromage blanc" }
+    - { nom: "Fatayer épinards (la pièce)", prix: "3.–", desc: "Pâtisserie salée fourrée aux épinards" }
+    - { nom: "Portion de frites", prix: "7.–", desc: "Faites maison" }
+
+- id: mezzes-froids
+  titre: "Mezzés froids"
+  plats:
+    - { nom: "Taboulé libanais", prix: "10.–", desc: "Boulgour, tomates, concombres, persil et menthe" }
+    - { nom: "Fattouche", prix: "10.–", desc: "Salade levantine : salade verte, concombres, radis, oignons, sumac" }
+    - { nom: "Houmous", prix: "10.–", desc: "Purée de pois chiches, huile de sésame, ail et jus de citron" }
+    - { nom: "Moutabal", prix: "10.–", desc: "Purée d'aubergines grillées, huile de sésame, graines de grenade" }
+    - { nom: "Salade mixte", prix: "10.–", desc: "Salade verte, tomates, concombres, carottes, oignons, olives" }
+    - { nom: "Salade Damas", prix: "15.–", desc: "Salade mixte et émincé de poulet grillé" }
+    - { nom: "Makdous (la pièce)", prix: "2.–", desc: "Mini aubergine farcie aux noix, poivrons, piment et ail, marinée à l'huile d'olive" }
+    - { nom: "Feuille de vigne (la pièce)", prix: "2.–", desc: "Farcie au riz, oignon et ail, marinée au citron et à l'huile d'olive" }
+    - { nom: "Salade syrienne", prix: "10.–", desc: "Yogourt, concombre râpé, ail et menthe" }
+
+- id: specialites
+  titre: "Spécialités"
+  note: "Toutes nos assiettes sont servies avec houmous et moutabal, sauf le cordon bleu et les nuggets."
+  plats:
+    - { nom: "Kofta agneau", prix: "26.–", desc: "Deux brochettes d'agneau farcies, assaisonnées au persil et aux oignons" }
+    - { nom: "Taouk poulet", prix: "26.–", desc: "Deux brochettes de poulet assaisonnées, sauce à l'ail" }
+    - { nom: "Mchakal", prix: "26.–", desc: "Une brochette de poulet et une brochette d'agneau assaisonnées" }
+    - { nom: "Mchakal Damas", prix: "32.–", desc: "Une brochette de poulet et deux brochettes d'agneau assaisonnées" }
+    - { nom: "Arayess agneau", prix: "26.–", desc: "Galette de pain fourrée à la viande d'agneau, persil et oignons" }
+    - { nom: "Chawarma Arabi", prix: "22.–", desc: "Galette de pain fourrée au poulet chawarma" }
+    - { nom: "Chawarma (poulet mariné)", prix: "22.–", desc: "Émincé de poulet, sauce à l'ail et sauce piquante" }
+    - { nom: "Assiette kebab", prix: "22.–", desc: "Houmous, riz, moutabal, frites, salade" }
+    - { nom: "Assiette poulet, poivrons", prix: "26.–", desc: "Poitrine de poulet, poivrons grillés, oignons, champignons" }
+    - { nom: "Nuggets", prix: "22.–", desc: "Nuggets (8 pièces), frites et salade" }
+    - { nom: "Falafel (végétarien)", prix: "22.–", desc: "Falafels (8 pièces), frites, salade, houmous et moutabal" }
+    - { nom: "Assiette cordon bleu", prix: "22.–", desc: "Cordon bleu (2 pièces), frites et salade" }
+    - { nom: "Foie d'agneau", prix: "26.–", desc: "Foie d'agneau poêlé à l'ail, aux oignons et au persil" }
+    - { nom: "Lahmacun", prix: "26.–", desc: "Viande hachée d'agneau, frites, houmous, moutabal, salade" }
+    - { nom: "Côtelettes d'agneau", prix: "26.–", desc: "Quatre côtelettes d'agneau, houmous, riz, moutabal, frites, salade" }
+
+- id: sandwichs
+  titre: "Sandwichs, galettes, tacos & box"
+  plats:
+    - { nom: "Sandwich", prix: "12.–", desc: "Kebab, kofta, poulet, hamburger, falafel ou foie d'agneau" }
+    - { nom: "Galette", prix: "12.–", desc: "Kebab, kofta, poulet, falafel ou foie d'agneau" }
+    - { nom: "Tacos", prix: "12.–", desc: "Kebab, kofta, nuggets, steak vigneron, merguez, falafel ou cordon bleu" }
+    - { nom: "Tacos bowl", prix: "14.–", desc: "Kebab, nuggets, cordon bleu ou poulet, avec frites, mozzarella et sauces" }
+    - { nom: "Box", prix: "12.–", desc: "Nuggets, kebab ou falafel" }
+    - { nom: "Menu fahita poulet", prix: "15.–", desc: "Sandwich fahita poulet, frites maison et boisson" }
+
+- id: pides
+  titre: "Pides"
+  note: "Tous nos pides sont servis avec houmous et moutabal, mozzarella, frites et salade."
+  plats:
+    - { nom: "Au fromage", prix: "20.–" }
+    - { nom: "Végétarien", prix: "20.–", desc: "Légumes au choix" }
+    - { nom: "Épinards", prix: "20.–" }
+    - { nom: "Tonno", prix: "20.–", desc: "Thon" }
+    - { nom: "Kebab", prix: "20.–", desc: "Viande de kebab" }
+    - { nom: "Patron", prix: "20.–", desc: "Olives, oignons, saucisse turque" }
+    - { nom: "Viande hachée", prix: "20.–" }
+    - { nom: "Poulet", prix: "20.–" }
+    - { nom: "Merguez", prix: "20.–", desc: "Merguez, olives, oignons" }
+
+- id: pizzas
+  titre: "Pizzas"
+  note: "Toutes nos pizzas avec mozzarella et sauce tomate."
+  plats:
+    - { nom: "Margherita", prix: "13.–" }
+    - { nom: "Funghi", prix: "18.–", desc: "Champignons" }
+    - { nom: "Végétarienne", prix: "18.–", desc: "Olives, poivrons, artichauts" }
+    - { nom: "Épinards", prix: "18.–", desc: "Épinards, ail" }
+    - { nom: "Napoli", prix: "18.–", desc: "Anchois, câpres, olives" }
+    - { nom: "Tonno", prix: "18.–", desc: "Thon, oignons, olives" }
+    - { nom: "Crevettes", prix: "18.–", desc: "Crevettes, ail" }
+    - { nom: "Fruits de mer", prix: "18.–", desc: "Fruits de mer, ail" }
+    - { nom: "Kebab", prix: "18.–", desc: "Viande de kebab, oignons" }
+    - { nom: "Viande hachée", prix: "18.–", desc: "Viande hachée, tranches d'oignons" }
+    - { nom: "Patron", prix: "18.–", desc: "Saucisse syrienne, olives, oignons" }
+
+- id: menu-du-jour
+  titre: "Menu du jour & soupe"
+  plats:
+    - { nom: "Menu du jour", prix: "20.–", desc: "Au choix : brochette taouk poulet, brochette kofta agneau, poêlée de poivrons, foie d'agneau ou kebab. Avec boisson, salade, riz et frites" }
+    - { nom: "Soupe de lentilles maison", prix: "5.–" }
+
+- id: boissons
+  titre: "Boissons"
+  plats:
+    - { nom: "Coca-Cola", prix: "4.–", desc: "Original ou zéro" }
+    - { nom: "Sprite, Fanta", prix: "4.–" }
+    - { nom: "Ramseier", prix: "4.–", desc: "Jus de pomme" }
+    - { nom: "Schweppes", prix: "4.–", desc: "Lemon" }
+    - { nom: "Red Bull", prix: "5.–", desc: "Original, zéro, fruit du dragon" }
+    - { nom: "Fizzy", prix: "5.–", desc: "Framboise, raisin, myrtille, citron" }
+    - { nom: "Oasis", prix: "4.–", desc: "Pomme-framboise, fraise, tropical" }
+    - { nom: "Eau", prix: "4.–", desc: "Plate ou gazeuse" }
+
+- id: vins
+  titre: "Vins"
+  note: "Prix au verre / à la bouteille."
+  plats:
+    - { nom: "Domaine Bousquet Organic Malbec 2025", prix: "6.– / 40.–" }
+    - { nom: "Château d'Auvernier, La Réserve des Pêcheurs, Chasselas", prix: "4.– / 24.–" }
+    - { nom: "Château d'Auvernier, La Réserve des Pêcheurs, Œil-de-Perdrix (rosé)", prix: "4.– / 30.–" }
+    - { nom: "Château d'Auvernier, La Réserve des Pêcheurs, Pinot noir", prix: "6.– / 30.–" }
+
+- id: bieres-spiritueux
+  titre: "Bières & spiritueux"
+  plats:
+    - { nom: "Feldschlösschen, Super Bock, Heineken", prix: "4.–" }
+    - { nom: "Bière pression", prix: "5.–" }
+    - { nom: "Panaché", prix: "6.–" }
+    - { nom: "Whisky au verre", prix: "10.–", desc: "Jack Daniel's, Chivas Regal 12 ans, Jameson, Ballantine's Finest, Glenfiddich 12 ans" }
+    - { nom: "Vodka au verre", prix: "10.–", desc: "Absolut, Belvedere, Smirnoff No. 21" }
+    - { nom: "Bouteille Jack Daniel's ou Absolut", prix: "120.–" }

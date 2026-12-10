@@ -1,0 +1,7 @@
+title: "Damas Grill"
+description: "Damas Grill, restaurant de cuisine orientale à La Chaux-de-Fonds : grillades, mezzés, chawarma, falafels, pides et pizzas. Sur place ou à emporter."
+url: "https://damasgrill.ch"
+baseurl: ""
+lang: fr-CH
+permalink: pretty
+exclude: [README.md, GUIDE.md, Gemfile, Gemfile.lock, vendor]

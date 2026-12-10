@@ -1,0 +1,37 @@
+{%- assign r = site.data.restaurant -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": {{ r.nom | jsonify }},
+  "url": "{{ site.url }}/",
+  "image": "{{ site.url }}/assets/img/partage.jpg",
+  "logo": "{{ site.url }}/assets/img/logo.webp",
+  {%- unless r.telephone_lien contains "000000000" %}
+  "telephone": {{ r.telephone_lien | jsonify }},
+  {%- endunless %}
+  "servesCuisine": ["Orientale", "Syrienne", "Libanaise", "Grillades"],
+  "priceRange": "CHF 10–35",
+  "hasMenu": "{{ site.url }}/carte/",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": {{ r.adresse.rue | jsonify }},
+    "postalCode": {{ r.adresse.npa | jsonify }},
+    "addressLocality": {{ r.adresse.ville | jsonify }},
+    "addressCountry": {{ r.adresse.pays | jsonify }}
+  },
+  "openingHoursSpecification": [
+    {%- assign premier = true -%}
+    {%- for h in r.horaires_restaurant -%}{%- if h.schema -%}
+    {%- unless premier %},{% endunless %}
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": {{ h.schema.jours | jsonify }},
+      "opens": {{ h.schema.ouvre | jsonify }},
+      "closes": {{ h.schema.ferme | jsonify }}
+    }
+    {%- assign premier = false -%}
+    {%- endif -%}{%- endfor %}
+  ]
+}
+</script>

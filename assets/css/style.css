@@ -1,0 +1,146 @@
+/* Damas Grill – feuille de style */
+@font-face{font-family:"Playfair Display";src:url("../fonts/playfair-display.woff2") format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:"Jost";src:url("../fonts/jost.woff2") format("woff2");font-weight:100 900;font-display:swap}
+
+:root{
+  --fond:#1B1917; --fond-2:#24211E; --fond-3:#2E2A26; --anthracite:#2A2826;
+  --or:#C9A55C; --or-clair:#E2C88E; --texte:#EFE6D2; --texte-2:#BFB5A2;
+  --ligne:rgba(201,165,92,.3);
+  --titre:"Playfair Display",Georgia,serif; --corps:"Jost",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--fond);color:var(--texte);font-family:var(--corps);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--or-clair)}
+a:hover{color:#fff}
+:focus-visible{outline:2px solid var(--or);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-999px;top:0;background:var(--or);color:var(--fond);padding:8px 14px;z-index:20}
+.skip:focus{left:8px}
+h1,h2,h3{font-family:var(--titre);font-weight:400;line-height:1.2;margin:0}
+.eyebrow{color:var(--or);letter-spacing:3px;text-transform:uppercase;font-size:14px}
+.muted{color:var(--texte-2)}
+
+/* Boutons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 26px;border-radius:999px;text-decoration:none;font-weight:500;border:1px solid var(--or);color:var(--texte);background:transparent;font-family:inherit;font-size:16px;cursor:pointer}
+.btn:hover{background:rgba(201,165,92,.12);color:var(--texte)}
+.btn-or{background:var(--or);color:var(--fond);font-weight:600}
+.btn-or:hover{background:var(--or-clair);color:var(--fond)}
+.btn-ghost{border-color:rgba(239,230,210,.4)}
+.btn svg{width:18px;height:18px}
+
+/* En-tête */
+.header{position:sticky;top:0;z-index:10;background:rgba(27,25,23,.96);border-bottom:1px solid var(--ligne);backdrop-filter:blur(6px)}
+.header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.brand{font-family:var(--titre);color:var(--or);font-size:21px;letter-spacing:2px;text-decoration:none;white-space:nowrap}
+.nav{display:flex;gap:26px;font-size:14px;letter-spacing:1px;text-transform:uppercase}
+.nav a{color:var(--texte);text-decoration:none;padding:6px 0}
+.nav a:hover,.nav a[aria-current="page"]{color:var(--or)}
+.header .btn{min-height:44px;padding:0 18px;font-size:15px}
+@media (max-width:760px){.nav{display:none}}
+
+/* Accueil : héros */
+.hero{position:relative;background:var(--anthracite);overflow:hidden;isolation:isolate}
+.hero-photo{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(27,25,23,.55),rgba(27,25,23,.8))}
+.hero .wrap{padding-top:88px;padding-bottom:88px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:22px}
+.hero-logo{width:100%;max-width:600px}
+.hero h1{font-size:clamp(30px,4.2vw,44px);max-width:760px}
+.hero p{margin:0;max-width:600px;color:#D9CFBC}
+.actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+
+.bandeau{background:var(--or);color:var(--fond)}
+.bandeau .wrap{display:flex;flex-wrap:wrap;gap:6px 32px;justify-content:center;padding-top:13px;padding-bottom:13px;font-weight:500;text-align:center}
+
+/* Sections */
+.section{padding:80px 0}
+.section-tete{text-align:center;margin-bottom:40px}
+.section-tete h2{font-size:clamp(30px,3.6vw,40px);margin-top:8px}
+.section-tete p{margin:12px auto 0;max-width:560px}
+
+.grille-plats{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+.plat{background:var(--fond-2);border:1px solid var(--ligne);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.plat img,.photo-vide{width:100%;aspect-ratio:4/3;object-fit:cover}
+.photo-vide{background:var(--fond-3) radial-gradient(circle at 50% 45%,rgba(201,165,92,.18),transparent 60%);display:flex;align-items:center;justify-content:center;color:rgba(201,165,92,.55)}
+.photo-vide svg{width:44px;height:44px}
+.plat-corps{padding:18px 20px 22px;display:flex;flex-direction:column;gap:6px}
+.plat-tete{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.plat h3{font-size:21px;font-weight:600}
+.prix{color:var(--or);font-weight:600;white-space:nowrap}
+.plat p{margin:0;color:var(--texte-2);font-size:15px}
+
+.mdj{display:flex;flex-wrap:wrap;background:var(--fond-2);border:1px solid var(--or);border-radius:16px;overflow:hidden}
+.mdj .photo-vide,.mdj img{flex:1 1 340px;min-height:260px;aspect-ratio:auto}
+.mdj-corps{flex:1 1 420px;padding:36px;display:flex;flex-direction:column;gap:12px}
+.mdj-tete{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.mdj h2{font-size:clamp(28px,3vw,36px)}
+.mdj-prix{font-family:var(--titre);color:var(--or);font-size:32px}
+.mdj p{margin:0}
+.mdj-extras{border-top:1px solid var(--ligne);padding-top:12px;display:flex;flex-wrap:wrap;gap:6px 28px;color:#D9CFBC;font-size:15px}
+.mdj-extras strong{color:var(--or)}
+
+.rubriques{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+.rubriques a{text-decoration:none;color:var(--texte);border:1px solid var(--ligne);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:2px;transition:border-color .2s,background .2s}
+.rubriques a:hover{border-color:var(--or);background:var(--fond-2)}
+.rubriques strong{font-family:var(--titre);font-weight:400;font-size:21px}
+.rubriques span{color:var(--texte-2);font-size:14px}
+
+.bloc-sombre{background:var(--fond-2);border-block:1px solid var(--ligne)}
+.duo{display:flex;flex-wrap:wrap;gap:40px;align-items:center}
+.duo>*{flex:1 1 380px}
+.duo h2{font-size:clamp(30px,3.6vw,40px);margin:8px 0 14px}
+.duo .photo-vide,.duo img{border-radius:14px}
+
+.horaires{display:flex;flex-direction:column;gap:6px;max-width:420px;margin:0;padding:0;list-style:none}
+.horaires li{display:flex;align-items:flex-end}
+.points{flex:1;border-bottom:2px dotted rgba(201,165,92,.45);margin:0 8px 7px;min-width:16px}
+.horaires .h{color:var(--or);white-space:nowrap}
+
+.infos{display:flex;flex-wrap:wrap;gap:40px}
+.infos-texte{flex:1 1 340px;display:flex;flex-direction:column;gap:22px}
+.infos-texte h2{font-size:clamp(30px,3.6vw,40px)}
+.label{color:var(--or);letter-spacing:2px;text-transform:uppercase;font-size:13px;margin-bottom:6px}
+.tel{color:var(--texte);font-size:20px}
+.carte-maps{flex:1 1 440px;min-height:380px;border:1px solid var(--ligne);border-radius:14px;overflow:hidden;background:var(--fond-3);display:flex;align-items:center;justify-content:center;text-align:center;padding:24px}
+.carte-maps iframe{border:0;width:100%;height:100%;min-height:380px;display:block}
+.carte-maps.ouverte{padding:0}
+.carte-maps p{margin:0 0 14px;color:var(--texte-2);font-size:14px;max-width:340px}
+
+/* Page carte */
+.carte-titre{text-align:center;padding:56px 0 18px}
+.carte-titre h1{font-size:clamp(36px,5vw,48px);margin-top:6px}
+.carte-titre p{margin:10px 0 0}
+.chips-barre{position:sticky;top:68px;z-index:9;background:rgba(27,25,23,.97);border-bottom:1px solid var(--ligne)}
+.chips{display:flex;gap:10px;overflow-x:auto;padding:12px 20px;scrollbar-width:none;max-width:1180px;margin:0 auto}
+.chips::-webkit-scrollbar{display:none}
+.chips a{flex:none;min-height:40px;display:inline-flex;align-items:center;padding:0 16px;border:1px solid rgba(201,165,92,.45);border-radius:999px;color:var(--texte);text-decoration:none;font-size:15px;white-space:nowrap}
+.chips a:hover{background:rgba(201,165,92,.15)}
+.carte-grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,470px),1fr));gap:52px 64px;align-items:start;padding-top:40px;padding-bottom:80px}
+.rubrique{scroll-margin-top:140px}
+.rubrique-tete{border-bottom:1px solid var(--or);padding-bottom:10px;margin-bottom:18px}
+.rubrique h2{font-weight:600;font-size:29px;color:var(--or)}
+.rubrique-tete p{margin:6px 0 0;color:var(--texte-2);font-size:15px;font-style:italic}
+.liste{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px}
+.ligne{display:flex;align-items:flex-end}
+.ligne .nom{font-family:var(--titre);font-size:19px}
+.liste .desc{display:block;color:var(--texte-2);font-size:15px;margin-top:1px}
+
+/* Pied de page */
+.footer{border-top:1px solid var(--ligne);background:#151311;color:var(--texte-2);font-size:14px}
+.footer .wrap{padding-top:36px;padding-bottom:36px;display:flex;flex-wrap:wrap;gap:18px 32px;justify-content:space-between;align-items:center}
+.footer a{color:var(--texte-2)}
+.footer .brand{font-size:19px}
+
+/* Bouton d'appel flottant (mobile) */
+.appel-flottant{position:fixed;right:16px;bottom:16px;z-index:11;width:58px;height:58px;border-radius:50%;background:var(--or);color:var(--fond);display:none;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(0,0,0,.45)}
+.appel-flottant svg{width:26px;height:26px}
+@media (max-width:760px){.appel-flottant{display:flex}.section{padding:60px 0}.mdj-corps{padding:26px}}
+
+/* Pages de texte */
+.texte{max-width:760px;margin:0 auto;padding:56px 20px 80px}
+.texte h1{font-size:40px;margin-bottom:24px}
+.texte h2{font-size:24px;margin:32px 0 8px;color:var(--or)}
+
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media (min-width:900px){.chips{flex-wrap:wrap;justify-content:center}}

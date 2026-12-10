@@ -1,0 +1,127 @@
+---
+layout: default
+title: Accueil
+titre_seo: "Damas Grill | Restaurant oriental à La Chaux-de-Fonds"
+description: "Damas Grill, cuisine orientale à La Chaux-de-Fonds : brochettes, chawarma, falafels, mezzés, pides et pizzas. Ouvert du mardi au dimanche, espace shisha."
+schema: true
+maps: true
+---
+{%- assign r = site.data.restaurant -%}
+<section class="hero">
+  {%- comment -%} Photo d'ambiance : déposer assets/img/accueil.jpg puis décommenter la ligne suivante {%- endcomment -%}
+  {%- comment -%}<img class="hero-photo" src="{{ '/assets/img/accueil.jpg' | relative_url }}" alt="" fetchpriority="high">{%- endcomment -%}
+  <div class="wrap">
+    <img class="hero-logo" src="{{ '/assets/img/logo.webp' | relative_url }}" alt="Damas Grill, cuisine orientale" width="732" height="180" fetchpriority="high">
+    <h1>Grillades, mezzés et saveurs de Damas au cœur de La&nbsp;Chaux-de-Fonds</h1>
+    <p>Brochettes grillées, chawarma, falafels maison et mezzés à partager. Sur place ou à emporter, du mardi au dimanche.</p>
+    <div class="actions">
+      <a class="btn btn-or" href="{{ '/carte/' | relative_url }}">Voir la carte</a>
+      <a class="btn" href="tel:{{ r.telephone_lien }}">{% include icone-tel.html %}Appeler</a>
+      <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination={{ r.maps_recherche | url_encode }}" rel="noopener" target="_blank">Itinéraire</a>
+    </div>
+  </div>
+</section>
+
+<div class="bandeau"><div class="wrap">
+  {%- for l in r.bandeau_horaires %}<span>{{ l }}</span>{% endfor -%}
+</div></div>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-tete">
+      <div class="eyebrow">Nos spécialités</div>
+      <h2>Les assiettes de la maison</h2>
+      <p class="muted">Servies avec houmous et moutabal (sauf cordon bleu et nuggets).</p>
+    </div>
+    <div class="grille-plats">
+      {%- for p in r.a_la_une %}
+      <article class="plat">
+        {% if p.photo != "" %}<img src="{{ p.photo | relative_url }}" alt="{{ p.nom }}" loading="lazy" width="800" height="600">{% else %}{% include photo-vide.html %}{% endif %}
+        <div class="plat-corps">
+          <div class="plat-tete"><h3>{{ p.nom }}</h3><span class="prix">{{ p.prix }}</span></div>
+          <p>{{ p.description }}</p>
+        </div>
+      </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="mdj">
+  {%- assign m = r.menu_du_jour -%}
+  <div class="mdj">
+    {% include photo-vide.html %}
+    <div class="mdj-corps">
+      <div class="mdj-tete"><h2 id="mdj">Menu du jour</h2><span class="mdj-prix">{{ m.prix }}</span></div>
+      <p class="muted">{{ m.choix }}</p>
+      <p>{{ m.accompagnement }}</p>
+      <div class="mdj-extras">{% for e in m.extras %}<span>{{ e.nom }} : <strong>{{ e.prix }}</strong></span>{% endfor %}</div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-tete">
+      <div class="eyebrow">La carte</div>
+      <h2>De quoi avez-vous envie ?</h2>
+    </div>
+    <div class="rubriques">
+      <a href="{{ '/carte/#mezzes-chauds' | relative_url }}"><strong>Mezzés</strong><span>chauds et froids</span></a>
+      <a href="{{ '/carte/#specialites' | relative_url }}"><strong>Spécialités</strong><span>brochettes et assiettes</span></a>
+      <a href="{{ '/carte/#sandwichs' | relative_url }}"><strong>Sandwichs &amp; galettes</strong><span>tacos, bowl et box</span></a>
+      <a href="{{ '/carte/#pides' | relative_url }}"><strong>Pides &amp; pizzas</strong><span>au four</span></a>
+      <a href="{{ '/carte/#boissons' | relative_url }}"><strong>Boissons</strong><span>softs, vins, bières</span></a>
+    </div>
+  </div>
+</section>
+
+<section id="shisha" class="section bloc-sombre">
+  <div class="wrap duo">
+    <div>
+      <div class="eyebrow">Espace shisha</div>
+      <h2>Prolongez la soirée</h2>
+      <p class="muted">{{ r.shisha_texte }}</p>
+      <ul class="horaires">
+        {%- for h in r.horaires_shisha %}
+        <li><span>{{ h.jours }}</span><span class="points"></span><span class="h">{{ h.heures }}</span></li>
+        {%- endfor %}
+      </ul>
+    </div>
+    {% include photo-vide.html %}
+  </div>
+</section>
+
+<section id="infos" class="section">
+  <div class="wrap infos">
+    <div class="infos-texte">
+      <h2>Infos &amp; accès</h2>
+      <div>
+        <div class="label">Adresse</div>
+        <address style="font-style:normal">{{ r.adresse.rue }}<br>{{ r.adresse.npa }} {{ r.adresse.ville }}</address>
+      </div>
+      <div>
+        <div class="label">Téléphone</div>
+        <a class="tel" href="tel:{{ r.telephone_lien }}">{{ r.telephone_affiche }}</a>
+      </div>
+      <div>
+        <div class="label">Horaires du restaurant</div>
+        <ul class="horaires">
+          {%- for h in r.horaires_restaurant %}
+          <li><span>{{ h.jours }}</span><span class="points"></span><span class="h">{{ h.heures }}</span></li>
+          {%- endfor %}
+        </ul>
+      </div>
+      <div class="actions" style="justify-content:flex-start">
+        <a class="btn btn-or" href="tel:{{ r.telephone_lien }}">{% include icone-tel.html %}Appeler</a>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query={{ r.maps_recherche | url_encode }}" rel="noopener" target="_blank">Ouvrir dans Google Maps</a>
+      </div>
+    </div>
+    <div class="carte-maps" data-maps="{{ r.maps_recherche }}">
+      <div>
+        <p>Le plan est fourni par Google Maps. En l'affichant, vous acceptez que Google reçoive votre adresse IP.</p>
+        <button class="btn" type="button">Afficher le plan</button>
+      </div>
+    </div>
+  </div>
+</section>

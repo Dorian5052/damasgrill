@@ -1,0 +1,35 @@
+---
+layout: default
+title: La carte
+permalink: /carte/
+titre_seo: "La carte | Damas Grill, cuisine orientale à La Chaux-de-Fonds"
+description: "La carte du Damas Grill : mezzés chauds et froids, brochettes kofta et taouk, chawarma, falafels, sandwichs, tacos, pides, pizzas et boissons. Prix en CHF."
+---
+<div class="carte-titre wrap">
+  <div class="eyebrow">Cuisine orientale</div>
+  <h1>La carte</h1>
+  <p class="muted">Prix en francs suisses. Sur place ou à emporter.</p>
+</div>
+<div class="chips-barre">
+  <nav class="chips" aria-label="Rubriques de la carte">
+    {%- for s in site.data.carte %}<a href="#{{ s.id }}">{{ s.titre }}</a>{% endfor -%}
+  </nav>
+</div>
+<div class="wrap carte-grille">
+  {%- for s in site.data.carte %}
+  <section class="rubrique" id="{{ s.id }}" aria-labelledby="t-{{ s.id }}">
+    <div class="rubrique-tete">
+      <h2 id="t-{{ s.id }}">{{ s.titre }}</h2>
+      {% if s.note %}<p>{{ s.note }}</p>{% endif %}
+    </div>
+    <ul class="liste">
+      {%- for p in s.plats %}
+      <li>
+        <div class="ligne"><span class="nom">{{ p.nom }}</span><span class="points"></span><span class="prix">{{ p.prix }}</span></div>
+        {%- if p.desc %}<span class="desc">{{ p.desc }}</span>{% endif %}
+      </li>
+      {%- endfor %}
+    </ul>
+  </section>
+  {%- endfor %}
+</div>
