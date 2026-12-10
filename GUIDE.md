@@ -5,6 +5,8 @@ Durée : environ 30 minutes, plus jusqu'à 24 h d'attente pour le domaine.
 
 Rien n'est publié tant que l'étape 3 n'est pas faite.
 
+Ordre important : ajouter le domaine dans GitHub (étape 3, point 4) **avant** de modifier le DNS chez Infomaniak (étape 5). GitHub le recommande pour que personne d'autre ne puisse utiliser le domaine entre-temps.
+
 ---
 
 ## Étape 1 : acheter le domaine chez Infomaniak (sans hébergement)
@@ -14,19 +16,15 @@ Rien n'est publié tant que l'étape 3 n'est pas faite.
 3. Mettre le restaurant (ou ton ami) comme **titulaire** du domaine, avec ses vraies coordonnées. C'est ce qui évite les problèmes connus avec l'ancien site.
 4. Activer l'authentification à deux facteurs sur le compte Infomaniak.
 
-## Étape 2 : créer le dépôt GitHub
+## Étape 2 : le dépôt GitHub (déjà fait)
 
-1. Se connecter sur github.com (compte gratuit).
-2. **New repository**, nom : `damasgrill`, visibilité **Public**.
-   GitHub Pages n'est gratuit que pour un dépôt public. Le code du site sera visible, mais il ne contient aucun mot de passe ni donnée privée.
-3. Envoyer tous les fichiers du dossier `damasgrill-site` dans le dépôt (bouton **Add file › Upload files**, puis glisser le contenu du dossier, pas le dossier lui-même). Valider avec **Commit changes**.
-   Si le dépôt est relié au projet Claude, je peux faire cet envoi à ta place.
+Le dépôt https://github.com/Dorian5052/damasgrill est créé, public, et contient tous les fichiers du site.
 
 ## Étape 3 : activer GitHub Pages
 
 1. Dans le dépôt : **Settings › Pages**.
 2. **Source** : *Deploy from a branch*. **Branch** : `main`, dossier `/ (root)`. **Save**.
-3. Après une ou deux minutes, le site est visible sur `https://<ton-identifiant>.github.io/damasgrill/` (la mise en page peut être incomplète à cette adresse provisoire, c'est normal ; elle sera correcte sur damasgrill.ch).
+3. Après une ou deux minutes, le site est visible sur `https://dorian5052.github.io/damasgrill/` (la mise en page peut être incomplète à cette adresse provisoire, c'est normal ; elle sera correcte sur damasgrill.ch).
 4. Toujours dans **Settings › Pages**, champ **Custom domain** : `damasgrill.ch`, puis **Save**.
 
 ## Étape 4 : protéger le domaine (recommandé)
@@ -51,7 +49,7 @@ Dans le Manager Infomaniak : **Domaines › damasgrill.ch › Zone DNS**.
 | AAAA | (vide ou @) | 2606:50c0:8001::153 |
 | AAAA | (vide ou @) | 2606:50c0:8002::153 |
 | AAAA | (vide ou @) | 2606:50c0:8003::153 |
-| CNAME | www | `<ton-identifiant>.github.io.` |
+| CNAME | www | `dorian5052.github.io.` |
 
 3. Attendre de quelques minutes à 24 h.
 

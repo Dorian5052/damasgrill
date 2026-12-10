@@ -4,8 +4,8 @@
 nom: "Damas Grill"
 slogan: "Cuisine orientale"
 
-telephone_affiche: "[TÉLÉPHONE À COMPLÉTER]"   # ex. "032 000 00 00"
-telephone_lien: "+41000000000"                # même numéro, format international, sans espaces
+telephone_affiche: "032 525 86 64"
+telephone_lien: "+41325258664"
 
 adresse:
   rue: "Rue des Musées 58"
