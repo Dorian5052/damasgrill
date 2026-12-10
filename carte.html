@@ -8,7 +8,10 @@ description: "La carte du Damas Grill : mezzés chauds et froids, brochettes kof
 <div class="carte-titre wrap">
   <div class="eyebrow">Cuisine orientale</div>
   <h1>La carte</h1>
-  <p class="muted">Prix en francs suisses. Sur place ou à emporter.</p>
+  <p class="muted">Prix en francs suisses. Sur place, à emporter ou en livraison.</p>
+  {%- if site.data.restaurant.just_eat != "" %}
+  <p style="margin-top:18px"><a class="btn btn-or" href="{{ site.data.restaurant.just_eat }}" rel="noopener" target="_blank">Commander sur Just Eat</a></p>
+  {%- endif %}
 </div>
 <div class="chips-barre">
   <nav class="chips" aria-label="Rubriques de la carte">

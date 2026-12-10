@@ -13,6 +13,10 @@ adresse:
   ville: "La Chaux-de-Fonds"
   pays: "CH"
 
+# Services et commande en ligne
+services: "Sur place, à emporter et en livraison"
+just_eat: "https://www.just-eat.ch/fr/menu/damas-grill"   # laisser vide "" pour masquer le bouton
+
 # Lien "Itinéraire" et carte Google Maps
 maps_recherche: "Damas Grill, Rue des Musées 58, 2300 La Chaux-de-Fonds"
 
@@ -35,6 +39,7 @@ bandeau_horaires:
   - "Restaurant : mardi–dimanche, 10h–23h"
   - "Shisha : jusqu'à 1h le vendredi et le samedi"
   - "Fermé le lundi"
+  - "Livraison avec Just Eat"
 
 shisha_texte: "Après le repas, installez-vous dans notre espace shisha pour prolonger la soirée entre amis."
 

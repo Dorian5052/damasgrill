@@ -12,10 +12,11 @@ maps: true
   {%- comment -%}<img class="hero-photo" src="{{ '/assets/img/accueil.jpg' | relative_url }}" alt="" fetchpriority="high">{%- endcomment -%}
   <div class="wrap">
     <img class="hero-logo" src="{{ '/assets/img/logo.webp' | relative_url }}" alt="Damas Grill, cuisine orientale" width="732" height="180" fetchpriority="high">
-    <h1>Grillades, mezzés et saveurs de Damas au cœur de La&nbsp;Chaux-de-Fonds</h1>
-    <p>Brochettes grillées, chawarma, falafels maison et mezzés à partager. Sur place ou à emporter, du mardi au dimanche.</p>
+    <h1>Grillades, mezzés et saveurs de Damas au cœur de <span style="white-space:nowrap">La Chaux-de-Fonds</span></h1>
+    <p>Brochettes grillées, chawarma, falafels maison et mezzés à partager. Sur place, à emporter ou en livraison, du mardi au dimanche.</p>
     <div class="actions">
       <a class="btn btn-or" href="{{ '/carte/' | relative_url }}">Voir la carte</a>
+      {% if r.just_eat != "" %}<a class="btn" href="{{ r.just_eat }}" rel="noopener" target="_blank">Commander sur Just Eat</a>{% endif %}
       <a class="btn" href="tel:{{ r.telephone_lien }}">{% include icone-tel.html %}Appeler</a>
       <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination={{ r.maps_recherche | url_encode }}" rel="noopener" target="_blank">Itinéraire</a>
     </div>
@@ -105,6 +106,10 @@ maps: true
         <a class="tel" href="tel:{{ r.telephone_lien }}">{{ r.telephone_affiche }}</a>
       </div>
       <div>
+        <div class="label">Services</div>
+        <div>{{ r.services }}</div>
+      </div>
+      <div>
         <div class="label">Horaires du restaurant</div>
         <ul class="horaires">
           {%- for h in r.horaires_restaurant %}
@@ -114,6 +119,7 @@ maps: true
       </div>
       <div class="actions" style="justify-content:flex-start">
         <a class="btn btn-or" href="tel:{{ r.telephone_lien }}">{% include icone-tel.html %}Appeler</a>
+        {% if r.just_eat != "" %}<a class="btn" href="{{ r.just_eat }}" rel="noopener" target="_blank">Commander sur Just Eat</a>{% endif %}
         <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query={{ r.maps_recherche | url_encode }}" rel="noopener" target="_blank">Ouvrir dans Google Maps</a>
       </div>
     </div>
