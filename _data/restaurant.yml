@@ -15,7 +15,8 @@ adresse:
 
 # Services et commande en ligne
 services: "Sur place, à emporter et en livraison"
-just_eat: "https://www.just-eat.ch/fr/menu/damas-grill"   # laisser vide "" pour masquer le bouton
+livraison_nom: "Uber Eats"
+livraison_lien: ""   # lien de la page Uber Eats du restaurant ; vide = boutons "Commander" masqués
 
 # Avis Google : coller ici le lien "Demander des avis" de la fiche Google du restaurant
 # (Google Business Profile > Demander des avis). En attendant, lien vers la fiche Google Maps.
@@ -43,7 +44,7 @@ bandeau_horaires:
   - "Restaurant : mardi–dimanche, 10h–23h"
   - "Shisha : jusqu'à 1h le vendredi et le samedi"
   - "Fermé le lundi"
-  - "Livraison avec Just Eat"
+  - "Livraison avec Uber Eats"
 
 shisha_texte: "Après le repas, installez-vous dans notre espace shisha pour prolonger la soirée entre amis."
 
@@ -80,7 +81,7 @@ menu_du_jour:
 # Questions fréquentes (accueil)
 faq:
   - q: "Faites-vous la livraison ?"
-    r: "Oui. Appelez-nous au 032 525 86 64 ou commandez sur Just Eat."
+    r: "Oui. Appelez-nous au 032 525 86 64 ou commandez sur Uber Eats."
   - q: "Avez-vous des plats végétariens ?"
     r: "Oui : falafels, mezzés (houmous, moutabal, taboulé, fattouche…), pides et pizzas végétariens, fatayer au fromage ou aux épinards."
   - q: "Que contiennent les assiettes ?"

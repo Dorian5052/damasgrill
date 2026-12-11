@@ -12,8 +12,8 @@
   {%- endunless %}
   "servesCuisine": ["Orientale", "Syrienne", "Libanaise", "Grillades"],
   "priceRange": "CHF 10–35",
-  {%- if r.just_eat != "" %}
-  "sameAs": [{{ r.just_eat | jsonify }}],
+  {%- if r.livraison_lien != "" %}
+  "sameAs": [{{ r.livraison_lien | jsonify }}],
   {%- endif %}
   "hasMenu": "{{ site.url }}/carte/",
   "address": {

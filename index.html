@@ -19,7 +19,7 @@ hero: true
     <p class="anim-in" style="--d:3">Brochettes, chawarma, falafels et mezzés à partager, au cœur de <span style="white-space:nowrap">La Chaux-de-Fonds</span>.</p>
     <div class="actions anim-in" style="--d:4">
       <a class="btn btn-or" href="{{ '/carte/' | relative_url }}">Voir la carte <span aria-hidden="true">→</span></a>
-      {% if r.just_eat != "" %}<a class="btn" href="{{ r.just_eat }}" rel="noopener" target="_blank">Commander sur Just Eat</a>{% endif %}
+      {% if r.livraison_lien != "" %}<a class="btn" href="{{ r.livraison_lien }}" rel="noopener" target="_blank">Commander sur {{ r.livraison_nom }}</a>{% endif %}
     </div>
   </div>
   <div class="hero-infos">
@@ -49,7 +49,7 @@ hero: true
       </div>
       <div class="atout reveal" style="--d:2">
         <svg aria-hidden="true" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 14h22v20H6zM28 20h8l6 7v7h-14z"/><circle cx="14" cy="36" r="4"/><circle cx="35" cy="36" r="4"/></svg>
-        <div><h3>Sur place, à emporter ou livré</h3><p>En salle, à emporter, ou livré chez vous avec Just Eat.</p></div>
+        <div><h3>Sur place, à emporter ou livré</h3><p>En salle, à emporter, ou livré chez vous, par téléphone ou sur {{ r.livraison_nom }}.</p></div>
       </div>
     </div>
   </div>
@@ -141,7 +141,7 @@ hero: true
     <ol class="etapes">
       <li class="reveal" style="--d:0"><span class="num"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h18M5 11v9M19 11v9M8 11V7a4 4 0 0 1 8 0v4"/></svg></span><h3>Sur place</h3><p class="muted">Installez-vous en salle, du mardi au dimanche de 10h à 23h, seul, en famille ou entre amis.</p></li>
       <li class="reveal" style="--d:1"><span class="num"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1 13H7zM9 8V6a3 3 0 0 1 6 0v2"/></svg></span><h3>À emporter</h3><p class="muted">Appelez le <a href="tel:{{ r.telephone_lien }}">{{ r.telephone_affiche }}</a>, on prépare votre commande et vous passez la chercher.</p></li>
-      <li class="reveal" style="--d:2"><span class="num"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg></span><h3>En livraison</h3><p class="muted">Restez au chaud : appelez le <a href="tel:{{ r.telephone_lien }}">{{ r.telephone_affiche }}</a>{% if r.just_eat != "" %} ou commandez sur <a href="{{ r.just_eat }}" rel="noopener" target="_blank">Just Eat</a>{% endif %}, on vous livre à domicile.</p></li>
+      <li class="reveal" style="--d:2"><span class="num"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg></span><h3>En livraison</h3><p class="muted">Restez au chaud : appelez le <a href="tel:{{ r.telephone_lien }}">{{ r.telephone_affiche }}</a>{% if r.livraison_lien != "" %} ou commandez sur <a href="{{ r.livraison_lien }}" rel="noopener" target="_blank">{{ r.livraison_nom }}</a>{% else %} ou commandez sur {{ r.livraison_nom }}{% endif %}, on vous livre à domicile.</p></li>
     </ol>
   </div>
 </section>
@@ -245,7 +245,7 @@ hero: true
     <p>Sur place, à emporter ou livré : on s'occupe de tout.</p>
     <div class="actions">
       <a class="btn btn-sombre" href="tel:{{ r.telephone_lien }}">{% include icone-tel.html %}{{ r.telephone_affiche }}</a>
-      {% if r.just_eat != "" %}<a class="btn btn-contour-sombre" href="{{ r.just_eat }}" rel="noopener" target="_blank">Commander sur Just Eat</a>{% endif %}
+      {% if r.livraison_lien != "" %}<a class="btn btn-contour-sombre" href="{{ r.livraison_lien }}" rel="noopener" target="_blank">Commander sur {{ r.livraison_nom }}</a>{% endif %}
     </div>
   </div>
 </section>
