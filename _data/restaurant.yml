@@ -59,7 +59,7 @@ a_la_une:
   - nom: "Mchakal Damas"
     prix: "32.–"
     description: "Une brochette de poulet et deux brochettes d'agneau assaisonnées."
-    photo: ""
+    photo: "/assets/img/plats/mchakal-damas.webp"
   - nom: "Kofta agneau"
     prix: "26.–"
     description: "Deux brochettes d'agneau farcies au persil et aux oignons."
