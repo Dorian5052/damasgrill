@@ -75,7 +75,7 @@ a_la_une:
   - nom: "Côtelettes d'agneau"
     prix: "26.–"
     description: "Quatre côtelettes d'agneau grillées."
-    photo: ""
+    photo: "/assets/img/plats/cotelettes-agneau.webp"
   - nom: "Arayess agneau"
     prix: "26.–"
     description: "Galette de pain fourrée à la viande d'agneau, persil et oignons."
