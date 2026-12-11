@@ -278,3 +278,4 @@ h1 em,h2 em{font-style:italic;color:var(--or)}
 .hero.avec-photo .hero-motif{display:none}
 .mdj img.mdj-photo{object-fit:cover;width:100%;max-height:420px}
 @media (min-width:1000px){.grille-plats{grid-template-columns:repeat(3,1fr)}}
+.photo-shisha{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;display:block}
