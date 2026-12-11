@@ -16,7 +16,7 @@ adresse:
 # Services et commande en ligne
 services: "Sur place, à emporter et en livraison"
 livraison_nom: "Uber Eats"
-livraison_lien: ""   # lien de la page Uber Eats du restaurant ; vide = boutons "Commander" masqués
+livraison_lien: "https://www.ubereats.com/ch-fr/store/damas-grill-cuisine-orientale/FaX4RgJ-UYqqDX3vry3sQw"   # lien de la page Uber Eats du restaurant ; vide = boutons "Commander" masqués
 
 # Avis Google : coller ici le lien "Demander des avis" de la fiche Google du restaurant
 # (Google Business Profile > Demander des avis). En attendant, lien vers la fiche Google Maps.
