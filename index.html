@@ -8,9 +8,9 @@ maps: true
 hero: true
 ---
 {%- assign r = site.data.restaurant -%}
-<section class="hero">
-  {%- comment -%} Photo d'ambiance : déposer assets/img/accueil.jpg puis décommenter la ligne suivante {%- endcomment -%}
-  {%- comment -%}<img class="hero-photo" src="{{ '/assets/img/accueil.jpg' | relative_url }}" alt="" fetchpriority="high">{%- endcomment -%}
+<section class="hero avec-photo">
+  {%- comment -%} Photo d'ambiance du haut de page {%- endcomment -%}
+  <img class="hero-photo" src="{{ '/assets/img/accueil.webp' | relative_url }}" alt="" fetchpriority="high">
   <div class="hero-motif" aria-hidden="true"></div>
   <div class="wrap hero-contenu">
     <div class="eyebrow anim-in" style="--d:0">Grillades · Mezzés · Shisha</div>
