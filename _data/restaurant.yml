@@ -72,6 +72,14 @@ a_la_une:
     prix: "22.–"
     description: "Galette de pain fourrée au poulet chawarma."
     photo: ""
+  - nom: "Côtelettes d'agneau"
+    prix: "26.–"
+    description: "Quatre côtelettes d'agneau grillées."
+    photo: ""
+  - nom: "Arayess agneau"
+    prix: "26.–"
+    description: "Galette de pain fourrée à la viande d'agneau, persil et oignons."
+    photo: ""
 
 menu_du_jour:
   photo: "/assets/img/plats/menu-du-jour.webp"
