@@ -63,7 +63,7 @@ a_la_une:
   - nom: "Kofta agneau"
     prix: "26.–"
     description: "Deux brochettes d'agneau farcies au persil et aux oignons."
-    photo: ""
+    photo: "/assets/img/plats/kofta-agneau.webp"
   - nom: "Taouk poulet"
     prix: "26.–"
     description: "Deux brochettes de poulet assaisonnées, sauce à l'ail."
