@@ -71,7 +71,7 @@ a_la_une:
   - nom: "Chawarma Arabi"
     prix: "22.–"
     description: "Galette de pain fourrée au poulet chawarma."
-    photo: ""
+    photo: "/assets/img/plats/chawarma-arabi.webp"
   - nom: "Côtelettes d'agneau"
     prix: "26.–"
     description: "Quatre côtelettes d'agneau grillées."
