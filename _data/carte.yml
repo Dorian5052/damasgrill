@@ -95,14 +95,28 @@
 - id: boissons
   titre: "Boissons"
   plats:
-    - { nom: "Coca-Cola", prix: "4.–", desc: "Original ou zéro" }
-    - { nom: "Sprite, Fanta", prix: "4.–" }
+    - { nom: "Café, express", prix: "4.–" }
+    - { nom: "Renversé", prix: "5.–" }
+    - { nom: "Cappuccino", prix: "5.–" }
+    - { nom: "Thé chaud", prix: "4.–" }
+    - { nom: "Chocolat chaud", prix: "5.–" }
+    - { nom: "Eau", prix: "4.–", desc: "Plate ou gazeuse" }
+    - { nom: "Coca-Cola", prix: "4.–", desc: "Original, zéro, vanille, cherry" }
+    - { nom: "Sprite, Fanta", prix: "4.–", desc: "Fanta exotic ou orange" }
+    - { nom: "Sinalco", prix: "4.–" }
     - { nom: "Ramseier", prix: "4.–", desc: "Jus de pomme" }
     - { nom: "Schweppes", prix: "4.–", desc: "Lemon" }
-    - { nom: "Red Bull", prix: "5.–", desc: "Original, zéro, fruit du dragon" }
+    - { nom: "Red Bull", prix: "5.–", desc: "Original, zéro ou fruit du dragon" }
+    - { nom: "Boisson énergétique Golden Eagle Xhaka", prix: "5.–" }
     - { nom: "Fizzy", prix: "5.–", desc: "Framboise, raisin, myrtille, citron" }
-    - { nom: "Oasis", prix: "4.–", desc: "Pomme-framboise, fraise, tropical" }
-    - { nom: "Eau", prix: "4.–", desc: "Plate ou gazeuse" }
+    - { nom: "Oasis", prix: "4.–", desc: "Pomme-poire, framboise-fraise, tropical" }
+    - { nom: "Ayran", prix: "4.–" }
+    - { nom: "Bière sans alcool", prix: "4.–" }
+
+- id: milkshakes
+  titre: "Milkshakes"
+  plats:
+    - { nom: "Milkshake", prix: "6.–", desc: "Fraise, framboise, chocolat, banane ou mélange de baies" }
 
 - id: vins
   titre: "Vins"
@@ -122,3 +136,11 @@
     - { nom: "Whisky au verre", prix: "10.–", desc: "Jack Daniel's, Chivas Regal 12 ans, Jameson, Ballantine's Finest, Glenfiddich 12 ans" }
     - { nom: "Vodka au verre", prix: "10.–", desc: "Absolut, Belvedere, Smirnoff No. 21" }
     - { nom: "Bouteille Jack Daniel's ou Absolut", prix: "120.–" }
+
+- id: shisha
+  titre: "Shisha"
+  note: "Plus de 30 arômes Swiss Smoke. Mardi–jeudi jusqu'à 23h, vendredi–samedi jusqu'à 1h."
+  plats:
+    - { nom: "Shisha 1 goût", prix: "18.–" }
+    - { nom: "Shisha 2 goûts", prix: "20.–" }
+    - { nom: "Supplément Bazooka", prix: "+2.–" }

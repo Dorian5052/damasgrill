@@ -268,3 +268,7 @@ h1 em,h2 em{font-style:italic;color:var(--or)}
 .carte-avis blockquote{margin:0;font-family:var(--titre);font-style:italic;font-size:18px;line-height:1.55;color:var(--texte);flex:1}
 .carte-avis figcaption{display:flex;flex-direction:column;gap:2px;border-top:1px solid var(--ligne);padding-top:14px}
 .carte-avis figcaption span{color:var(--texte-2);font-size:13px}
+
+.aromes{display:flex;flex-wrap:wrap;gap:8px}
+.aromes span{border:1px solid rgba(201,165,92,.4);border-radius:999px;padding:5px 12px;font-size:13.5px;color:var(--texte)}
+.aromes span:last-child{border-style:dashed;color:var(--texte-2)}

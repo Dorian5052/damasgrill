@@ -152,6 +152,15 @@ hero: true
       <div class="eyebrow">Espace shisha</div>
       <h2>Prolongez <em>la soirée.</em></h2>
       <p class="muted">{{ r.shisha_texte }}</p>
+      <ul class="horaires" style="margin-bottom:22px">
+        {%- for p in r.shisha_prix %}
+        <li><span>{{ p.nom }}</span><span class="points"></span><span class="h">{{ p.prix }}</span></li>
+        {%- endfor %}
+      </ul>
+      <div class="aromes" aria-label="Quelques arômes">
+        {%- for a in r.shisha_aromes %}<span>{{ a }}</span>{% endfor %}<span>…et d'autres</span>
+      </div>
+      <div class="label" style="margin-top:22px">Horaires shisha</div>
       <ul class="horaires">
         {%- for h in r.horaires_shisha %}
         <li><span>{{ h.jours }}</span><span class="points"></span><span class="h">{{ h.heures }}</span></li>

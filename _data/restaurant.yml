@@ -46,7 +46,12 @@ bandeau_horaires:
   - "Fermé le lundi"
   - "Livraison avec Uber Eats"
 
-shisha_texte: "Après le repas, installez-vous dans notre espace shisha pour prolonger la soirée entre amis."
+shisha_texte: "Après le repas, installez-vous dans notre espace shisha pour prolonger la soirée entre amis. Plus de 30 arômes Swiss Smoke, fruités, frais ou classiques."
+shisha_prix:
+  - { nom: "Shisha 1 goût", prix: "18.–" }
+  - { nom: "Shisha 2 goûts", prix: "20.–" }
+  - { nom: "Supplément Bazooka", prix: "+2.–" }
+shisha_aromes: ["Double Apple", "Love", "Blue Mist", "Baja Lemon Chill", "Grape Mint", "Black Grape", "Blueberry", "Ice Dragon Fruit", "Hawaii", "Moscow", "Watermelon Chill", "Ice Melon", "Cold Peach", "Tropical Fruit", "Ice Ananas", "Capri Sonne", "Absolute Zero", "Mi Amor"]
 
 # Spécialités mises en avant sur l'accueil (le nom doit exister dans la carte).
 # photo: chemin d'une image dans assets/img/plats/ (laisser vide = emplacement provisoire)
