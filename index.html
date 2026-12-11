@@ -79,7 +79,7 @@ hero: true
 <section class="wrap reveal" aria-labelledby="mdj">
   {%- assign m = r.menu_du_jour -%}
   <div class="mdj">
-    {% include photo-vide.html %}
+    {%- if m.photo != "" and m.photo -%}<img class="mdj-photo" src="{{ m.photo | relative_url }}" alt="Brochettes de poulet, kofta et côtelettes d'agneau sur le grill" loading="lazy">{%- else -%}{% include photo-vide.html %}{%- endif -%}
     <div class="mdj-corps">
       <div class="eyebrow">Tous les jours</div>
       <div class="mdj-tete"><h2 id="mdj">Menu du jour</h2><span class="mdj-prix">{{ m.prix }}</span></div>

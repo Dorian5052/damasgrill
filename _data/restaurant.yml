@@ -74,6 +74,7 @@ a_la_une:
     photo: ""
 
 menu_du_jour:
+  photo: "/assets/img/plats/menu-du-jour.webp"
   prix: "20.–"
   choix: "Au choix : brochette taouk poulet, brochette kofta agneau, poêlée de poivrons, foie d'agneau ou kebab."
   accompagnement: "Servi avec boisson, salade, riz et frites."
