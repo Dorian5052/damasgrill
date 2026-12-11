@@ -273,6 +273,6 @@ h1 em,h2 em{font-style:italic;color:var(--or)}
 .aromes span{border:1px solid rgba(201,165,92,.4);border-radius:999px;padding:5px 12px;font-size:13.5px;color:var(--texte)}
 .aromes span:last-child{border-style:dashed;color:var(--texte-2)}
 /* Photo de fond du haut de page : voile sombre pour garder le logo et le texte lisibles */
-.hero.avec-photo .hero-photo{filter:saturate(.75) blur(1.5px);transform:scale(1.03)}
+.hero.avec-photo .hero-photo{filter:saturate(.9) blur(1px);transform:scale(1.03)}
 .hero.avec-photo::after{background:radial-gradient(ellipse at 50% 45%,rgba(27,25,23,.64),rgba(27,25,23,.84) 70%)}
 .hero.avec-photo .hero-motif{display:none}
