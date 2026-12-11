@@ -67,7 +67,7 @@ a_la_une:
   - nom: "Taouk poulet"
     prix: "26.–"
     description: "Deux brochettes de poulet assaisonnées, sauce à l'ail."
-    photo: ""
+    photo: "/assets/img/plats/taouk-poulet.webp"
   - nom: "Chawarma Arabi"
     prix: "22.–"
     description: "Galette de pain fourrée au poulet chawarma."
