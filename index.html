@@ -25,7 +25,7 @@ hero: true
   <div class="hero-infos">
     <div class="wrap">
       <div><span class="label">Horaires</span>Mardi – dimanche, 10h – 23h</div>
-      <div><span class="label">Adresse</span>{{ r.adresse.rue }}, {{ r.adresse.ville }}</div>
+      <div><span class="label">Adresse</span><a href="https://www.google.com/maps/dir/?api=1&amp;destination={{ r.maps_recherche | url_encode }}" target="_blank" rel="noopener" title="Ouvrir l'itinéraire">{{ r.adresse.rue }}, {{ r.adresse.ville }}</a></div>
       <div><span class="label">Téléphone</span><a href="tel:{{ r.telephone_lien }}">{{ r.telephone_affiche }}</a></div>
     </div>
   </div>
