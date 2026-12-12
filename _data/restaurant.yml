@@ -53,7 +53,7 @@ shisha_prix:
   - { nom: "Supplément Bazooka", prix: "+2.–" }
 shisha_aromes: ["Double Apple", "Love", "Blue Mist", "Baja Lemon Chill", "Grape Mint", "Black Grape", "Blueberry", "Ice Dragon Fruit", "Hawaii", "Moscow", "Watermelon Chill", "Ice Melon", "Cold Peach", "Tropical Fruit", "Ice Ananas", "Capri Sonne", "Absolute Zero", "Mi Amor"]
 # Arômes affichés en cliquant sur « Voir tous les arômes »
-shisha_aromes_plus: ["Balkan Night", "Baja Blue", "Ice The Twisted", "Lemon Chill", "Mulberry Exotic", "Grape", "Blue Ice", "Double Melon Ice", "Cucumber Chill", "Swiss Bonbon", "Lemon Mint", "Ice Cactus"]
+shisha_aromes_plus: ["Balkan Night", "Baja Blue", "Ice The Twisted", "Lemon Chill", "Mulberry Exotic", "Grape", "Blue Ice", "Double Melon Ice", "Cucumber Chill", "Swiss Bonbon", "Lemon Mint", "Ice Cactus", "Pear Chill", "Queen of Africa"]
 
 # Spécialités mises en avant sur l'accueil (le nom doit exister dans la carte).
 # photo: chemin d'une image dans assets/img/plats/ (laisser vide = emplacement provisoire)
