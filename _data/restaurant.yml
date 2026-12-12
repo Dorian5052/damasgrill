@@ -20,7 +20,7 @@ livraison_lien: "https://www.ubereats.com/ch-fr/store/damas-grill-cuisine-orient
 
 # Avis Google : coller ici le lien "Demander des avis" de la fiche Google du restaurant
 # (Google Business Profile > Demander des avis). En attendant, lien vers la fiche Google Maps.
-avis_google: "https://www.google.com/maps/search/?api=1&query=Damas+Grill+Rue+des+Mus%C3%A9es+58+La+Chaux-de-Fonds"
+avis_google: "https://www.google.com/maps/search/?api=1&query=Damas+Grill+Cuisine+Orientale+Rue+des+Mus%C3%A9es+58+2300+La+Chaux-de-Fonds"
 
 # Lien "Itinéraire" et carte Google Maps
 maps_recherche: "Damas Grill, Rue des Musées 58, 2300 La Chaux-de-Fonds"
