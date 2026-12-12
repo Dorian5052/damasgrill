@@ -158,7 +158,7 @@ hero: true
         {%- endfor %}
       </ul>
       <div class="aromes" aria-label="Quelques arômes">
-        {%- for a in r.shisha_aromes %}<span>{{ a }}</span>{% endfor %}<span>…et d'autres</span>
+        {%- for a in r.shisha_aromes %}<span>{{ a }}</span>{% endfor %}{% for a in r.shisha_aromes_plus %}<span class="arome-plus" hidden>{{ a }}</span>{% endfor %}<button type="button" class="aromes-bouton" aria-expanded="false" onclick="var o=this.getAttribute('aria-expanded')==='true';this.parentNode.querySelectorAll('.arome-plus').forEach(function(e){e.hidden=o});this.setAttribute('aria-expanded',!o);this.textContent=o?'Voir tous les arômes +':'Réduire −'">Voir tous les arômes +</button>
       </div>
       <div class="label" style="margin-top:22px">Horaires shisha</div>
       <ul class="horaires">
